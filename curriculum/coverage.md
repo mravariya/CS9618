@@ -1,0 +1,30 @@
+# Syllabus map and completion ledger
+
+Checked against the official 2027–2029 syllabus, version 3, on 21 December 2026. Topic names below are short navigation labels; consult the official document for authoritative requirements. No claim of alignment beyond 2029.
+
+| Topic | Teaching folder | Sections | Main paper | Status |
+|---|---|---|---|---|
+| 1 | [Information representation](../topics/01-information-representation/README.md) | 1.1–1.3 | 1 | Complete |
+| 2 | [Communication](../topics/02-communication/README.md) | 2.1 | 1 | Skeleton only |
+| 3 | [Hardware](../topics/03-hardware/README.md) | 3.1–3.2 | 1 | Skeleton only |
+| 4 | [Processor fundamentals](../topics/04-processor-fundamentals/README.md) | 4.1–4.3 | 1 | Skeleton only |
+| 5 | [System software](../topics/05-system-software/README.md) | 5.1–5.2 | 1 | Skeleton only |
+| 6 | [Security, privacy and integrity](../topics/06-security-privacy-integrity/README.md) | 6.1–6.2 | 1 | Skeleton only |
+| 7 | [Ethics and ownership](../topics/07-ethics-ownership/README.md) | 7.1 | 1 | Skeleton only |
+| 8 | [Databases](../topics/08-databases/README.md) | 8.1–8.3 | 1 | Skeleton only |
+| 9 | [Algorithm design](../topics/09-algorithm-design/README.md) | 9.1–9.2 | 2 | Skeleton only |
+| 10 | [Data types and structures](../topics/10-data-types-structures/README.md) | 10.1–10.4 | 2 | Skeleton only |
+| 11 | [Programming](../topics/11-programming/README.md) | 11.1–11.3 | 2 | Skeleton only |
+| 12 | [Software development](../topics/12-software-development/README.md) | 12.1–12.3 | 2 | Skeleton only |
+| 13 | [Advanced data representation](../topics/13-advanced-data-representation/README.md) | 13.1–13.3 | 3 | Skeleton only |
+| 14 | [Internet technologies](../topics/14-internet-technologies/README.md) | 14.1–14.2 | 3 | Skeleton only |
+| 15 | [Advanced hardware](../topics/15-advanced-hardware/README.md) | 15.1–15.2 | 3 | Skeleton only |
+| 16 | [Advanced system software](../topics/16-advanced-system-software/README.md) | 16.1–16.2 | 3 | Skeleton only |
+| 17 | [Security](../topics/17-security/README.md) | 17.1 | 3 | Skeleton only |
+| 18 | [Artificial intelligence](../topics/18-artificial-intelligence/README.md) | 18.1 | 3 | Skeleton only |
+| 19 | [Advanced problem-solving](../topics/19-advanced-problem-solving/README.md) | 19.1–19.2 | 3, 4 | Skeleton only |
+| 20 | [Further programming](../topics/20-further-programming/README.md) | 20.1–20.2 | 3, 4 | Skeleton only |
+
+Every folder README maps its component sections and lists the required artefacts. Section 20.1 includes paradigms not all examined in Paper 4: see assessment.md. Topic 1 coverage is tracked at lesson and assessment level in its instructor manual.
+
+Source: [official syllabus](https://www.cambridgeinternational.org/Images/721397-2027-2029-syllabus.pdf), content overview pp. 9–10; Topic 1 pp. 14–15.

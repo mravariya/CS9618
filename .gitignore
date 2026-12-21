@@ -1,15 +1,4 @@
-.DS_Store
-*.pyc
 __pycache__/
-.venv_pdf/
-.venv_manim/
-
-# Manim output (re-render locally)
-**/media/
-*.swp
-.idea/
-.vscode/
-
-# Optional: full Teach Cambridge extract (duplicates + large archives).
-# Remove the next line if you want to version-control the full `_source/` tree.
-_source/
+*.py[cod]
+.venv/
+.DS_Store
