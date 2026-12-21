@@ -4,12 +4,12 @@ Original classroom materials for Mahesh Ravariya’s Cambridge International AS 
 
 ## Ready for the next lesson
 1. Select **Code → Download ZIP** on GitHub and extract it. Open [index.html](index.html) locally; GitHub’s file preview shows source rather than running HTML. No server, npm, CDN or slide library is required.
-2. Open [Topic 1](topics/01-information-representation/README.md), [Topic 2](topics/02-communication/README.md), [Topic 3](topics/03-hardware/README.md), [Topic 4](topics/04-processor-fundamentals/README.md), [Topic 5](topics/05-system-software/README.md), [Topic 6](topics/06-security-privacy-integrity/README.md), [Topic 7](topics/07-ethics-ownership/README.md), or [Topic 8](topics/08-databases/README.md). Start with the relevant instructor manual, then launch its offline slides.
+2. Open [Topic 1](topics/01-information-representation/README.md), [Topic 2](topics/02-communication/README.md), [Topic 3](topics/03-hardware/README.md), [Topic 4](topics/04-processor-fundamentals/README.md), [Topic 5](topics/05-system-software/README.md), [Topic 6](topics/06-security-privacy-integrity/README.md), [Topic 7](topics/07-ethics-ownership/README.md), [Topic 8](topics/08-databases/README.md), or [Topic 9](topics/09-algorithm-design/README.md). Start with the relevant instructor manual, then launch its offline slides.
 3. Student copies: reading, pre-class, post-class, practicals, starter, quiz and assessment. **Keep solutions.py, test_solutions.py, mark-scheme.md and the quiz answer section out of assessment handouts. This public repository cannot hide answers.**
 4. Use Python 3.10+ (standard library only): `python -m unittest discover -s topics/01-information-representation -p 'test_*.py'`. Run `python tools/validate.py` for repository checks.
 
 ## Honest coverage
-**Topics 1–8 are complete. Topics 9–20 are skeleton-only, not classroom-ready.** Each has a section map, intended destination and explicit completion gate. Continue with **Topic 9, sections 9.1–9.2** next; do not skip ahead.
+**Topics 1–9 are complete. Topics 10–20 are skeleton-only, not classroom-ready.** Each has a section map, intended destination and explicit completion gate. Continue with **Topic 10, sections 10.1–10.4** next; do not skip ahead.
 
 [Full topic/status map](curriculum/coverage.md) · [Assessment and official resources](curriculum/assessment.md) · [Rebuild audit](docs/rebuild-audit.md) · [Next-run brief](NEXT-RUN.md)
 
@@ -17,4 +17,4 @@ Original classroom materials for Mahesh Ravariya’s Cambridge International AS 
 All new explanations, tasks and rubrics are original, written in an exam-style format, and are **not Cambridge questions or official marking guidance**. Cambridge materials are linked, never mirrored. The MIT license and existing contributor attribution are retained: [LICENSE](LICENSE). Third-party resources retain their own licenses; link to them rather than redistribute them. Historical Git commits may still contain removed PDFs; this rebuild removes them from the current teaching tree, not from Git history.
 
 ## Assessment correction
-**Paper 3 is Advanced Theory. Paper 4 is the computer-based Practical.** Python work in this course develops understanding throughout, but Topics 1–8 are assessed as Paper 1 theory. See the linked assessment guide for durations, marks and weightings.
+**Paper 3 is Advanced Theory. Paper 4 is the computer-based Practical.** Python work in this course develops understanding throughout, but Topics 1–8 are assessed as Paper 1 theory; Topic 9 develops Paper 2 pseudocode and algorithm-design competence. See the linked assessment guide for durations, marks and weightings.
