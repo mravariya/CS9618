@@ -28,7 +28,7 @@ class CommunicationTests(unittest.TestCase):
         mailbox(initial, [("read","m")])
         self.assertEqual(initial, {"m":False})
     def test_09_mail_invalid(self):
-        for data, ops in (({"m":1}, []), ({"m":False},[("read","absent")]), ({},[("send",None)])):
+        for data, ops in (({"m":1}, []), ({"m":False},[("read","absent")]), ({},[("send",None)]), ({"m":False},[("read",[])])):
             with self.subTest(data=data,ops=ops), self.assertRaises(ValueError): mailbox(data,ops)
     def test_10_packet_splits(self):
         self.assertEqual(packetise(b"ABCDEFGHIJ",4), [Packet(0,3,b"ABCD"),Packet(1,3,b"EFGH"),Packet(2,3,b"IJ")])
@@ -67,7 +67,7 @@ class CommunicationTests(unittest.TestCase):
     def test_24_route_disconnected(self):
         self.assertIsNone(shortest_route({"A":[],"D":[]},"A","D"))
     def test_25_route_invalid(self):
-        for graph, src, dst in (({"A":["Z"]},"A","A"),({"A":[]},"A","Z"),({"A":"A"},"A","A")):
+        for graph, src, dst in (({"A":["Z"]},"A","A"),({"A":[]},"A","Z"),({"A":"A"},"A","A"), ({"A":[]},[],"A")):
             with self.subTest(graph=graph,src=src,dst=dst), self.assertRaises(ValueError): shortest_route(graph,src,dst)
     def test_26_circuit_blocking(self):
         self.assertEqual(circuit_budget(96,24,5),(4,1,0))
