@@ -25,3 +25,5 @@ These are two checked video listings, not a claim that videos were watched or ac
 2. Consult official notation only to resolve syntax; do not copy official examples as submitted work.
 3. Use one relevant primary reference/video excerpt, then close it and solve a new case.
 4. Return to quiz/post-class feedback and record a corrected rule with a counterexample.
+
+For a final independent check, solve a new trace without the reference page open.
