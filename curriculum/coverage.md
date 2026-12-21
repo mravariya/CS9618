@@ -20,7 +20,7 @@ Checked against the official 2027–2029 syllabus, version 3, on 21 December 202
 | 14 | [Internet technologies](../topics/14-internet-technologies/README.md) | 14.1–14.2 | 3 | Complete |
 | 15 | [Advanced hardware](../topics/15-advanced-hardware/README.md) | 15.1–15.2 | 3 | Complete |
 | 16 | [Advanced system software](../topics/16-advanced-system-software/README.md) | 16.1–16.2 | 3 | Complete |
-| 17 | [Security](../topics/17-security/README.md) | 17.1 | 3 | Skeleton only |
+| 17 | [Security](../topics/17-security/README.md) | 17.1 | 3 | Complete |
 | 18 | [Artificial intelligence](../topics/18-artificial-intelligence/README.md) | 18.1 | 3 | Skeleton only |
 | 19 | [Advanced problem-solving](../topics/19-advanced-problem-solving/README.md) | 19.1–19.2 | 3, 4 | Skeleton only |
 | 20 | [Further programming](../topics/20-further-programming/README.md) | 20.1–20.2 | 3, 4 | Skeleton only |
@@ -89,7 +89,7 @@ Models are finite, serial and in memory: equal-stage independent-instruction pip
 
 All13 artefacts matched authored committed source; the refined deck was read back after the keyboard improvement. All questions/explanations/guidance are original; official material is linked, not mirrored. Topics1–14 retained unchanged. Next: Topic16, recheck official scope before authoring. Earlier next-topic statements are historical checkpoints.
 
-## Current checkpoint — Topic 16, 21 December 2026
+## Historical checkpoint — Topic 16, 21 December 2026
 
 Topics 1–16 are complete; Topics 17–20 remain skeleton-only. Topic 16 covers 16.1 Purposes of an Operating System then 16.2 Translation Software, checked against official version 3 printed p.35 before authoring. Its 13 artefacts include 36 offline interactive slides, substantial reading, six timed lessons/pedagogy/misconceptions/component map, pre/post tasks, five Python labs/challenges, starter/reference code, 28 test methods, 20 formative checks and an original 40-mark assessment/separate guidance.
 
@@ -98,3 +98,11 @@ The unchanged read-only validation workflow passed the complete candidate in [ru
 Commit-pinned private previews loaded the public committed source at 390px and 1280px. All 36 positions were checked with notes/reveals hidden and shown: no horizontal overflow. Previous/Next, selector, Home/End, arrows, Show all/return, notes and feedback controls were exercised. The phone paging diagram and desktop syntax-route diagram were visually inspected. No preview was published. Actual local ZIP extraction, video playback and caption accuracy were not tested.
 
 All 13 artefacts matched authored committed source after trimming only editor-added trailing whitespace. Models cover deterministic one-burst schedulers, paging/segment arithmetic, FIFO/LRU traces, a toy lexer/name grammar and safe numeric RPN. They do not implement real processes, disk/RAM activity, a general parser/compiler, or arbitrary source execution. Test coverage is bounded, not a proof of every workload or written answer. All new questions/explanations/guidance are original; official material is linked, not mirrored. Topics 1–15 retained unchanged. Next: Topic 17, section 17.1, after rechecking official scope. Earlier next-topic statements are historical checkpoints.
+
+## Current checkpoint — Topic 17, 21 December 2026
+
+Topics 1–17 are complete; Topics 18–20 remain skeleton-only. Topic 17 covers §17.1, rechecked against official version 3 printed p.36. All 13 artefacts are present: 36 offline interactive slides, substantial reading, six timed lessons/pedagogy/misconceptions/component map, pre/post work, five safe Python labs/challenges, starter/reference code, 28 tests, 20 formative checks, original 40-mark assessment/separate guidance, and primary resources/two free video selections.
+
+The unchanged read-only validation workflow passed the full Topic 17 candidate in [run 305](https://github.com/mravariya/CS9618/actions/runs/50780959087), commit bc6b1585da8ddcf920dfea89f32d2a33725ab52c, before gate upgrade. The raw job log showed all 28 SecurityTests methods passing, Ran 28 tests / OK, and the repository-wide PASS for gates, local links, offline assets and reference tests. All 13 committed sources matched authored content after trimming trailing whitespace; the final slide CSS revision was read back separately and matched. Immutable committed-source browser frames at 390px and 1280px checked all 36 positions with notes/reveal states, with no horizontal overflow. Selector, Previous/Next, Home/End, arrow navigation and Show all/return worked. The phone private-delivery diagram and revised desktop TLS diagram were visually inspected. GitHub CSP required explicit execution of the unchanged deck script in the private frame; no preview was published. Actual local ZIP extraction, third-party video playback/caption accuracy and live TLS interoperability were not tested.
+
+Models cover key-role labels, safe-default TLS context configuration without sockets, a bounded certificate facts policy, SHA-256 manifest comparison and a conceptual evidence trace. They do not implement encryption, signing, X.509 validation or live TLS. Test coverage is bounded functional evidence, not a security proof or a mark for written explanations. Conceptual QKD is distinguished from classical post-quantum cryptography; no attack construction or hardness analysis. All new questions/explanations/guidance are original. Topics 1–16 retained unchanged. Next: Topic 18, §18.1, after rechecking official scope. Earlier next-topic statements are historical checkpoints.
