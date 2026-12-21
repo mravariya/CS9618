@@ -1,0 +1,21 @@
+# After class — retrieval, transfer and reflection
+
+Spend 15 minutes after each lesson, then revisit missed answers after two days and a week. Attempt without notes before correcting in a different colour. These are original tasks, not official examination questions.
+
+1. **After L1:** Recommend a service model for a growing field centre. Include one advantage, one drawback, thick/thin-client choice and one public/private-cloud distinction.
+2. **After L2:** Draw a four-host bus, a four-host star, a four-node full mesh and a hybrid. For each, describe a message route and identify one important failure. Calculate the mesh link count.
+3. **After L3:** A remote valley station has no cable provider and no terrestrial line of sight. Compare satellite with a hypothetical dedicated fibre installation. Explain the roles of NIC, WNIC, repeater, switch, server, WAP and router without treating them as interchangeable.
+4. **After L4:** Trace [2,5,1,4] Mbit arriving at the start of each second, rate 3 Mbit/s, initial 1 Mbit; stalls consume nothing. Explain on-demand versus live streaming, and why a switched full-duplex link differs from a shared half-duplex segment.
+5. **After L5:** Compare 192.168.8.63 and 192.168.8.64 under /24 then /26. Explain how a dynamic address is acquired and why private addressing does not replace access controls. Contrast WWW and Internet and name two access infrastructures.
+6. **After L6:** Write a complete journey for https://weather.example.org/plots/day.svg from tablet to remote service, separating DNS, local delivery, routing and the web request. Give two reasons a failed page load need not mean “the Internet is down”. Complete the assessment after revision.
+
+## Teacher answers and success criteria
+
+1. Client-server centralises records/accounts/backup management; availability/administration cost is a drawback. Thick clients suit offline analysis; thin clients suit reliable centrally served work. Public provision serves multiple customers; private cloud serves one organisation. Accept other choices only with explicit scenario trade-offs.
+2. Bus signal propagates on shared backbone, backbone failure can disable segment. Star known-unicast A→switch→B, access failure affects one host, centre failure affects star. Mesh route uses available links; 4×3/2=6 links; loss of enough incident links isolates a node. Hybrid combines stars/backbone mesh with a named route and inherited failure point. Do not accept a ring as a required replacement for bus.
+3. Satellite offers coverage without terrestrial cable/line of sight to another ground station, but cost/weather/orbit-dependent delay can matter; the antenna still needs suitable sky visibility. Fibre offers high capacity/low electrical interference but installation to a valley can be expensive. NIC/WNIC interface wired/wireless host links; repeater regenerates signal; switch forwards LAN frames; server supplies a service; WAP bridges wireless LAN access; router forwards between IP networks.
+4. Levels [0,2,0,1], no stalls. Live follows a current source, stored on-demand permits flexible replay/seek. Shared Ethernet can collide due to propagation delay and uses detection/backoff; full-duplex switched links do not use CSMA/CD.
+5. Same /24, different /26 blocks (0–63,64–127). DHCP request/offer/request/acknowledgement establishes lease and parameters; renewal may keep address. Private scope does not block all local/permitted traffic: firewall/authentication still matter. Internet is network infrastructure; WWW a service of linked resources. Examples: PSTN/modem access, dedicated line, cellular infrastructure, fibre provider or satellite.
+6. Cache/resolver obtains host address; tablet uses WNIC/radio→WAP→switch, gateway routes toward provider and destination; client connects to server address and requests /plots/day.svg, receives resource. DNS failure, inaccessible server, local radio interference or an overloaded service can each prevent loading without global network failure. DNS does not return the SVG contents.
+
+Extension: propose an improved network for the centre with a labelled diagram, two justified choices, a failure case and one limitation of the Python model. There is no single best purchase specification; grade technical reasoning, not brand names.
