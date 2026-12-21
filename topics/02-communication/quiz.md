@@ -55,4 +55,3 @@ Original questions; not Cambridge past-paper extracts. Attempt the relevant bloc
 18. Different /24 prefixes; a router is needed between subnets. Prefix comparison alone cannot establish host existence, routing success or permission.
 19. IPv4 32 bits/four decimal octets; IPv6 128 bits/hexadecimal colon groups with zero-compression rules. Dynamic concerns time-limited allocation; private concerns scope/non-global routing. A dynamic address can be private or public.
 20. data.example.org; /reports/tide.html. DNS resolves hostname to address records (possibly cache/resolver hierarchy); client still connects and requests the resource. Query is day=2; fragment chart is handled by client.
-21. 
