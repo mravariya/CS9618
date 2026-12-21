@@ -6,7 +6,7 @@ Checked against the official 2027–2029 syllabus, version 3, on 21 December 202
 |---|---|---|---|---|
 | 1 | [Information representation](../topics/01-information-representation/README.md) | 1.1–1.3 | 1 | Complete |
 | 2 | [Communication](../topics/02-communication/README.md) | 2.1 | 1 | Complete |
-| 3 | [Hardware](../topics/03-hardware/README.md) | 3.1–3.2 | 1 | Skeleton only |
+| 3 | [Hardware](../topics/03-hardware/README.md) | 3.1–3.2 | 1 | Complete |
 | 4 | [Processor fundamentals](../topics/04-processor-fundamentals/README.md) | 4.1–4.3 | 1 | Skeleton only |
 | 5 | [System software](../topics/05-system-software/README.md) | 5.1–5.2 | 1 | Skeleton only |
 | 6 | [Security, privacy and integrity](../topics/06-security-privacy-integrity/README.md) | 6.1–6.2 | 1 | Skeleton only |
@@ -29,4 +29,6 @@ Every folder README maps its component sections and lists the required artefacts
 
 Source: [official syllabus](https://www.cambridgeinternational.org/Images/721397-2027-2029-syllabus.pdf), content overview pp. 9–10; Topic 1 pp. 14–15.
 
-Topic 2 is complete across section 2.1: 36 offline slides, reading, six-lesson manual, pre/post work, five Python modelling labs, 27 reference test methods, 20 formative checks, an original 40-mark assessment and resource/video listings. Its instructor manual provides the component evidence map. Next unfinished: Topic 3, sections 3.1–3.2. Topics 3–20 remain skeleton-only.
+Topic 2 is complete across section 2.1: 36 offline slides, reading, six-lesson manual, pre/post work, five Python modelling labs, 27 reference test methods, 20 formative checks, an original 40-mark assessment and resource/video listings. Its instructor manual provides the component evidence map. Next unfinished: Topic 4, sections 4.1–4.3. Topics 4–20 remain skeleton-only.
+
+Topic 3 is complete across 3.1–3.2: 36 offline slides, original reading, six-lesson manual and component evidence map, pre/post work, five Python modelling labs/challenges, 27 test methods, 20 formative checks, an original 40-mark assessment with marking guidance, and curated free resource/video listings. The read-only workflow passed its committed candidate pack (run 39); responsive committed-source rendering and slide interactions were checked at phone/desktop widths. Resource listings were read, not video playback-tested. Topics 1–2 were retained unchanged.
