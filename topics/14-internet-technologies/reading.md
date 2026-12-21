@@ -527,3 +527,43 @@ Draw the four layers at both hosts and put two routers between them. Trace an HT
 ## Scope, sources and safe use
 
 See [resources](resources.md) for primary documentation and official Cambridge links. All explanations and exercises here are original; no official questions, schemes or syllabus prose are reproduced. Plain protocol names do not imply a secure deployment recommendation. Labs use synthetic in-memory data only: no sockets, credentials, packet capture, scanning or downloaded content. No timing prediction, real routing convergence, TCP implementation, peer discovery or real mail server is simulated. Public answers and notes must be removed from closed handouts.
+
+## Four original diagrams for retelling
+
+### Diagram 1 — layer responsibilities
+
+|Layer|Distinct responsibility|
+|---|---|
+|Application|Service exchange meanings|
+|Transport|Application endpoint service|
+|Internet|Delivery across networks|
+|Link|Current local-hop delivery|
+
+### Diagram 2 — packaging at hosts and a router
+
+~~~text
+Sender: application → TCP → IP → frame
+Router: frame → IP → new frame
+Receiver: frame → IP → TCP → application
+~~~
+
+### Diagram 3 — mail roles
+
+~~~text
+Sender client --SMTP--> sending server --SMTP--> recipient server
+Recipient server <--IMAP or POP3--> recipient client
+~~~
+
+Submission/relay and mailbox access are distinct roles, even if one service provider supplies both.
+
+### Diagram 4 — alternative routes
+
+~~~text
+      B
+    /   \
+   A     D
+    \   /
+      C
+~~~
+
+Removing B–D leaves A–C–D. Removing both links into D leaves no path. This undirected conceptual drawing does not assert measured delay or automatic convergence. The Python graph must list each intended directed edge explicitly.
