@@ -17,7 +17,7 @@ Checked against the official 2027–2029 syllabus, version 3, on 21 December 202
 | 11 | [Programming](../topics/11-programming/README.md) | 11.1–11.3 | 2 | Complete |
 | 12 | [Software development](../topics/12-software-development/README.md) | 12.1–12.3 | 2 | Complete |
 | 13 | [Advanced data representation](../topics/13-advanced-data-representation/README.md) | 13.1–13.3 | 3 | Complete |
-| 14 | [Internet technologies](../topics/14-internet-technologies/README.md) | 14.1–14.2 | 3 | Skeleton only |
+| 14 | [Internet technologies](../topics/14-internet-technologies/README.md) | 14.1–14.2 | 3 | Complete |
 | 15 | [Advanced hardware](../topics/15-advanced-hardware/README.md) | 15.1–15.2 | 3 | Skeleton only |
 | 16 | [Advanced system software](../topics/16-advanced-system-software/README.md) | 16.1–16.2 | 3 | Skeleton only |
 | 17 | [Security](../topics/17-security/README.md) | 17.1 | 3 | Skeleton only |
@@ -77,7 +77,7 @@ All 13 artefacts matched committed source after trimming only editor-added trail
 
 Models use synthetic values only, strict integer counts/minor units, a finite booking state contract and an explicit empty-mean rule. They do not implement real payment/refunds, persistence or concurrency; tests do not grade diagrams/prose or establish every sequence. All questions, explanations and guidance are original; official material is linked, not mirrored. Topics 1–11 retained unchanged. Next: Topic 13 (13.1 User-defined data types, then 13.2 File organisation and access, then 13.3 Floating-point numbers, representation and manipulation). Earlier next-topic statements are historical checkpoints.
 
-## Current boundary — Topic 13, 21 December 2026
+## Historical checkpoint — Topic 13, 21 December 2026
 
 Topics 1–13 are complete; Topics 14–20 remain skeleton-only. Topic 13 covers 13.1 User-defined data types → 13.2 File organisation and access → 13.3 Floating-point numbers, representation and manipulation. Its 13 artefacts include 36 offline interactive slides with reference/slot/bit-weight/normalisation diagrams, substantial reading, six timed lessons and component map, pre/post tasks, five Python labs/challenges, starter/reference code, 28 test methods, 20 formative checks and an original 40-mark assessment/separate guidance. Official version 3 printed pp.32–33 and the pseudocode guide were rechecked.
 
@@ -86,3 +86,13 @@ All 13 artefacts matched committed source after trimming only editor-added trail
 Private rendering fetched the refined committed source at 390px and 1280px, visited all 36 slides and checked no horizontal overflow. Selector, Previous/Next, Home/End/arrows, feedback reveal/hide, teacher notes on/off and Show all/return passed at both widths. The phone collision table and desktop normalisation table were visually inspected. No page errors were reported. No preview was published; core slides have no network assets. Actual local ZIP extraction, external video playback and caption accuracy were not tested.
 
 The models use synthetic data, checked index references and in-memory record storage; no persistence/deletion/concurrency or disk timing is claimed. Record-address hashes are not cryptographic work. Exact Fraction oracles support a stated signed floating format, positive-only nearest/ties-even encoder and explicit no-subnormal/range-error rules. Tests do not grade prose/diagrams or prove every input. All explanations/questions/guidance are original. Topics 1–12 retained unchanged. Next: Topic 14, 14.1 Protocols then 14.2 Circuit switching, packet switching. Earlier next-topic statements are historical checkpoints.
+
+## Current boundary — Topic 14, 21 December 2026
+
+Topics 1–14 are complete; Topics 15–20 remain skeleton-only. Topic 14 contains all 13 artefacts: 36 offline slides with four diagrams/tables, substantial reading, six timed lessons/component map, pre/post tasks, five safe Python labs/challenges, starter/reference code, 28 test methods, 20 formative checks, an original 40-mark assessment/separate guidance and curated resources/two free video selections. Official version 3 printed p.33 was rechecked before authoring. Scope: 14.1 shared protocol rules; stack rationale; Application, Transport, Internet and Link responsibilities plus host-to-host encapsulation; HTTP, FTP, POP3, IMAP, SMTP and BitTorrent purposes; then 14.2 circuit phases, reservation/admission, benefits/drawbacks/applications; packet sharing, headers, forwarding/queues, routing, reordering/loss/reconstruction and conditional resilience.
+
+The unchanged read-only validation workflow passed the full 13-artefact candidate in [run 246](https://github.com/mravariya/CS9618/actions/runs/50759137084), [commit](https://github.com/mravariya/CS9618/commit/8d1f7a27dead9244aa3ae1b5345c4fa22a71c148). The raw job log showed all 28 Topic 14 CommunicationTests methods passing, Ran 28 tests / OK, followed by the repository-wide PASS for gates, local links, offline assets and reference tests. The reading diagrams and stricter invalid-input checks subsequently passed [run 249](https://github.com/mravariya/CS9618/actions/runs/50760571220), [commit](https://github.com/mravariya/CS9618/commit/a7927b911d973f272972b6a13466b5117571455d), before gate upgrade.
+
+Committed-source private previews loaded the public source and checked all 36 selectors at 390px and 1280px with no horizontal overflow (including revealed feedback/notes checks). Previous/Next, Home/End, arrows, notes on/off and Show all/return worked in the desktop audit; phone clicks exercised navigation, feedback and notes. The phone four-layer table and desktop alternate-route diagram were visually inspected. No script/load errors were reported. Nothing was published; core slides have no network assets. Actual local ZIP extraction, video playback and caption accuracy were not tested.
+
+All 13 artefacts matched authored committed source after trimming only editor-added trailing whitespace; refined reading/code/tests were checked at the refined commit and unchanged resources matched the earlier candidate. The Python models are conceptual/in-memory, not protocol implementations or network timing predictions. Tests do not assess written reasoning. Topics 1–13 retained unchanged. Next: Topic 15, sections 15.1–15.2; confirm exact official scope before writing. Earlier next-topic statements are historical checkpoints.
