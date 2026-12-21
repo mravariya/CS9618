@@ -40,7 +40,7 @@ def mailbox(initial, operations):
     synced = set()
     downloaded = set()
     for action, key in operations:
-        if action == "read" and key in server:
+        if action == "read" and type(key) is str and key in server:
             server[key] = True
         elif action == "sync" and key is None:
             synced = {k for k, read in server.items() if read}
@@ -104,6 +104,7 @@ def shortest_route(graph, source, destination):
     breaks ties. Real internet routers do not run this global model per packet.
     """
     if (not isinstance(graph, dict) or any(type(k) is not str for k in graph) or
+            type(source) is not str or type(destination) is not str or
             source not in graph or destination not in graph):
         raise ValueError("known text endpoints required")
     if any(not isinstance(ns, (tuple, list)) or
