@@ -1,21 +1,26 @@
-# Continue at Topic 3
+# Continue at Topic 4
 
 ## Completed inventory — 21 December 2026
 
-* Topic 1 (1.1–1.3): complete, unchanged during the Topic 2 continuation. Its existing 36 slides, reading, six-lesson manual, pre/post work, Python practicals/tests, quizzes, original assessment and resources are retained.
-* Topic 2 (2.1): complete. topics/02-communication contains README plus all 13 required artefacts: slides.html (36 offline slides), reading.md, instructor.md (six 60-minute lessons), pre-class.md, post-class.md, practicals.md (five modelling labs), starter.py, solutions.py, test_solutions.py (27 methods), quiz.md (20 checks), assessment.md (40 marks), mark-scheme.md and resources.md. Every 2.1 component has an evidence row in the instructor manual. Assessments and explanations are original, not copied Cambridge material.
-* Topics 3–20: skeleton-only, not classroom-ready. No partial Topic 3 pack has been started.
+* Topic 1 (1.1–1.3): complete, retained unchanged. Existing 36 slides and full teaching/assessment/practical pack.
+* Topic 2 (2.1): complete, retained unchanged. Existing 36 offline slides, six-lesson manual, five modelling labs, 27 test methods, 20 checks, original 40-mark assessment and full supporting pack.
+* Topic 3 (3.1–3.2): complete. topics/03-hardware now contains README and all 13 required artefacts: slides.html (36 offline slides), reading.md, instructor.md (six 60-minute lessons and full component evidence map), pre-class.md, post-class.md, practicals.md (five labs/challenges), starter.py, solutions.py, test_solutions.py (27 methods), quiz.md (20 checks), assessment.md (original 40 marks), mark-scheme.md and resources.md. Covers device operations/memory/embedded/feedback, then all six standard gates and conversions among statements, expressions, circuits and truth tables. Includes original inline symbols and a labelled worked circuit. All questions and marking guidance are independently authored, not copied Cambridge items.
+* Topics 4–20: skeleton-only, not classroom-ready. No Topic 4 teaching pack has been started. Stop/resume boundary is clean after Topic 3.
 
-## Verification and known limitations
+## Verification and limitations
 
-The read-only Validate classroom resources workflow runs compileall, local-link/artefact/offline-slide checks and separate per-topic unittest processes. It now checks complete packs and candidate folders containing slides. Topics 1 and 2 passed; Topic 2's committed HTML rendered at desktop and phone widths with navigation, notes and answer reveals exercised. External resource/video listings were inspected, but actual video playback/download was not tested. Core teaching needs no Internet. The workflow retains contents: read and uses the publisher-documented checkout runtime to avoid its deprecated Node 20 warning. Check the newest Actions run after any new commit.
+The read-only Validate classroom resources workflow still has contents: read and runs compileall plus tools/validate.py. It checks 20 honest gates, local links, artefact completeness, offline assets and isolated per-topic unittest processes. Run 39 passed the committed Topic 3 candidate pack, including reference tests, before gate upgrades. Completion-record commits trigger the same checks: inspect the newest Actions result before new work. No workflow/tool changes were needed in this continuation.
 
-## Next run
+Committed Topic 3 HTML was rendered privately at 390px phone and 1280px desktop widths with controls, answer reveals and notes exercised. The gate grid was improved for narrow screens and the compound circuit checked visually. Raw-main CDN caching initially showed old source, so the accepted check loaded commit-pinned source. GitHub's file preview shows HTML, not a running deck; teaching remains download ZIP -> extract -> open index.html. Core assets need no Internet. Actual local ZIP extraction was not exercised in the browser environment.
 
-1. Read root README.md, curriculum/coverage.md and curriculum/assessment.md. Recheck the official 2027–2029 version 3 syllabus and any updates before authoring.
-2. Start topics/03-hardware at **3.1 Computers and their components**, then **3.2 Logic gates and logic circuits**. Use the current official document, not historical scaffold assumptions. Do not redo Topics 1–2.
-3. Build the full artefact set listed in Topic 3's README to the completed-topic pattern. Hardware operations need original causal explanations and labelled sequences; logic needs original truth tables/circuit representations, worked derivations, Python models, solutions and tests. Do not merely swap nouns in an earlier pack.
-4. Run python tools/validate.py and reference tests, inspect rendered committed slides at desktop/narrow widths, check resource links, and only then upgrade the gate and coverage ledger. Gate changes must reflect real completeness.
-5. Continue with Topic 4 (4.1–4.3) only after Topic 3 is complete. Stop at a clean topic boundary and update this file with the exact next section.
+Official syllabus/update and external resource/video listings were inspected. Video playback, captions, region availability and downloads were not tested. Python models are teaching abstractions, not real device/safety controllers. Paper 3 is Advanced Theory; Paper 4 is Practical.
 
-Keep repository Public; change nothing outside it. Paper 3 is Advanced Theory; Paper 4 is Practical. Link official syllabuses/past-paper listings rather than copying syllabus prose, questions, mark schemes or PDFs. All new assessment material must be original.
+## Next run: Topic 4 in syllabus order
+
+1. Read README.md, curriculum/coverage.md and curriculum/assessment.md. Recheck the official 2027–2029 version 3 syllabus and update notice; do not rely on an old scaffold alone.
+2. Start topics/04-processor-fundamentals at **4.1 Central Processing Unit (CPU) Architecture**, then **4.2 Assembly Language**, then **4.3 Bit manipulation**. Do not redo Topics 1–3.
+3. Build all 13 artefacts to the completed-topic pattern. Use original labelled processor/data-flow and fetch/execute traces, instruction/register worked examples, an explicit instruction-set model, Python tasks/solutions/tests, and distinct shifts/masks examples appropriate to the current syllabus. Do not merely replace nouns in an earlier pack. Verify all official notation and scope before authoring.
+4. Keep its README SKELETON ONLY until full coverage, original assessment/marking, verified free resources, runnable tests and committed offline slides are all present. Let the read-only workflow validate the candidate pack; fix failures, inspect committed slides at desktop/phone widths and exercise interactions before upgrading gates.
+5. After Topic 4 is complete, continue Topic 5, then onward in order as the run allows. Stop at a clean topic boundary and update this file and coverage.md with the exact next section. Leave every unfinished gate honest.
+
+Keep CS9618 Public; change nothing outside it. Link official syllabus/past-paper pages rather than mirroring PDFs, questions or mark schemes. No official syllabus prose is copied into teaching text. Avoid including teacher answer files in assessment handouts: this public repository cannot hide them.
