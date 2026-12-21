@@ -5,7 +5,7 @@ Checked against the official 2027–2029 syllabus, version 3, on 21 December 202
 | Topic | Teaching folder | Sections | Main paper | Status |
 |---|---|---|---|---|
 | 1 | [Information representation](../topics/01-information-representation/README.md) | 1.1–1.3 | 1 | Complete |
-| 2 | [Communication](../topics/02-communication/README.md) | 2.1 | 1 | Skeleton only |
+| 2 | [Communication](../topics/02-communication/README.md) | 2.1 | 1 | Complete |
 | 3 | [Hardware](../topics/03-hardware/README.md) | 3.1–3.2 | 1 | Skeleton only |
 | 4 | [Processor fundamentals](../topics/04-processor-fundamentals/README.md) | 4.1–4.3 | 1 | Skeleton only |
 | 5 | [System software](../topics/05-system-software/README.md) | 5.1–5.2 | 1 | Skeleton only |
@@ -28,3 +28,5 @@ Checked against the official 2027–2029 syllabus, version 3, on 21 December 202
 Every folder README maps its component sections and lists the required artefacts. Section 20.1 includes paradigms not all examined in Paper 4: see assessment.md. Topic 1 coverage is tracked at lesson and assessment level in its instructor manual.
 
 Source: [official syllabus](https://www.cambridgeinternational.org/Images/721397-2027-2029-syllabus.pdf), content overview pp. 9–10; Topic 1 pp. 14–15.
+
+Topic 2 is complete across section 2.1: 36 offline slides, reading, six-lesson manual, pre/post work, five Python modelling labs, 27 reference test methods, 20 formative checks, an original 40-mark assessment and resource/video listings. Its instructor manual provides the component evidence map. Next unfinished: Topic 3, sections 3.1–3.2. Topics 3–20 remain skeleton-only.
