@@ -1,36 +1,23 @@
 # Topic 10 — Data types and structures
 
-**Status: SKELETON ONLY — not ready to teach**
+**Status: COMPLETE** —21 December2026. Original teaching for9618 examinations2027–2029, syllabus version3. AS Paper2, in order **10.1 Data Types and Records →10.2 Arrays →10.3 Files →10.4 Introduction to ADTs**. Independent resource, not a Cambridge publication.
 
-9618, examinations 2027–2029. Syllabus section 10.1–10.4. AS; Paper 2.
-
-## Teaching destination
-Choose a data structure and trace its operations with boundary cases.
-
-## Section map
-- 10.1: types-and-records
-- 10.2: arrays
-- 10.3: files
-- 10.4: ADTs
+## Teach from this pack
+Download the complete repository ZIP, extract and open [launcher](../../index.html); select Topic10. GitHub previews HTML source, not running slides. The [36-slide offline deck](slides.html) needs no server, package or network. Start with the [six-lesson instructor manual and component map](instructor.md), then [student reading](reading.md).
 
 ## Materials
-The next author must create all of the following, in this order. These are planned filenames, not working links:
+- [Pre-class](pre-class.md) and [post-class](post-class.md) tasks, with separate teacher feedback.
+- [Five Python practicals/challenges](practicals.md), [starter](starter.py), [reference implementations](solutions.py), [28 reference test methods](test_solutions.py). Python3.10+, standard library only.
+- [20 formative checks](quiz.md), [original40-mark assessment](assessment.md), [separate original marking guidance](mark-scheme.md).
+- [Checked free primary resources and two video listings](resources.md), including official syllabus/notation/past-paper listings.
 
-- `slides.html`
-- `reading.md`
-- `instructor.md`
-- `pre-class.md`
-- `post-class.md`
-- `practicals.md`
-- `starter.py`
-- `solutions.py`
-- `test_solutions.py`
-- `quiz.md`
-- `assessment.md`
-- `mark-scheme.md`
-- `resources.md`
+## Scope and distinctions
+Scalar types and record definition/field access; inclusive1D/2D array bounds and processing; linear-search and bubble-sort pseudocode; line-text file modes/EOF/closure; ADT behaviour, justification, add/edit/delete traces and array-backed stack/queue/linked-list representations. AS10.4 does not require writing ADT pseudocode: optional Python implementation inspection is enrichment, not a new examination demand. See the instructor component map for precise slide/task/assessment evidence. Paper3 is Advanced Theory; Paper4 is the programming Practical.
 
-## Completion gate
-Do not mark complete until all mapped sections have original explanations and worked examples; offline slides; timed pedagogy and misconceptions; pre/post tasks with answers; runnable Python tasks, solutions and tests; formative and summative questions with mark schemes; verified free resources and videos. Cite section numbers, not copied syllabus objectives. Validate every local link and run all tests. Work in syllabus order: complete the preceding topic first.
+## Safe use and honest limits
+File labs use invented data only in TemporaryDirectory. Python lists are dynamic; fixed capacity, rectangular shape and one-based access are explicit model contracts. Python annotations do not enforce types; validation is explicit. Stack/queue correction operations affect top/front, not arbitrary native middle access. The linked-list model uses array indices and a separate free chain. Public solutions/tests/notes/reveals/marking guidance/feedback cannot be hidden: exclude teacher answers from closed handouts. Tests check reference models, not written diagrams or every possible input.
 
-Official reference: [Cambridge 9618 overview](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-computer-science-9618/) · [current syllabus](https://www.cambridgeinternational.org/Images/721397-2027-2029-syllabus.pdf) · [official past-paper listings](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-computer-science-9618/past-papers/). No official questions or mark schemes are reproduced here.
+## Verification —21 December2026
+All13 artefacts matched authored committed source after trimming only editor-added trailing whitespace. The unchanged read-only workflow passed the full candidate in [run171](https://github.com/mravariya/CS9618/actions/runs/50735738946), [commit](https://github.com/mravariya/CS9618/commit/46a6ae984159838fbb2314db030b5ece62a433ab); the final resource-text correction also passed in [run172](https://github.com/mravariya/CS9618/actions/runs/50736034024), [commit](https://github.com/mravariya/CS9618/commit/957719e4971167a00d7f687818658dbb00749025), before gate upgrade. Committed-source inline rendering at390px/1280px checked Previous/Next, arrows, Home/End, selector (including every slide), answer reveals, teacher notes and Show all/return. All36 slides had no horizontal overflow; no interaction errors were observed. The labelled linked-list table was visually inspected on both widths. The first network preview was sandbox-blocked and a GitHub-origin rendering inherited script restrictions; neutral private inline rendering of the same source ran correctly. No preview was published. Core slides have no network assets. Video playback/captions and actual ZIP extraction were not tested.
+
+Official version3 sections10.1–10.4 and the2027–2029 pseudocode guide were read before authoring. All questions, explanations and marking guidance are original. Official resources are linked, not mirrored. Topics1–9 retained unchanged. Next unfinished topic:11 Programming; Topics11–20 remain skeleton-only. Further record commits trigger fresh checks; inspect the latest workflow before continuing.
