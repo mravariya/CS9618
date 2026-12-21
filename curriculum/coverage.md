@@ -19,7 +19,7 @@ Checked against the official 2027–2029 syllabus, version 3, on 21 December 202
 | 13 | [Advanced data representation](../topics/13-advanced-data-representation/README.md) | 13.1–13.3 | 3 | Complete |
 | 14 | [Internet technologies](../topics/14-internet-technologies/README.md) | 14.1–14.2 | 3 | Complete |
 | 15 | [Advanced hardware](../topics/15-advanced-hardware/README.md) | 15.1–15.2 | 3 | Complete |
-| 16 | [Advanced system software](../topics/16-advanced-system-software/README.md) | 16.1–16.2 | 3 | Skeleton only |
+| 16 | [Advanced system software](../topics/16-advanced-system-software/README.md) | 16.1–16.2 | 3 | Complete |
 | 17 | [Security](../topics/17-security/README.md) | 17.1 | 3 | Skeleton only |
 | 18 | [Artificial intelligence](../topics/18-artificial-intelligence/README.md) | 18.1 | 3 | Skeleton only |
 | 19 | [Advanced problem-solving](../topics/19-advanced-problem-solving/README.md) | 19.1–19.2 | 3, 4 | Skeleton only |
@@ -88,3 +88,13 @@ Commit-pinned private previews loaded the public committed source at 390px and 1
 Models are finite, serial and in memory: equal-stage independent-instruction pipeline, stream-count classification, round-robin partial sums, strict no-overcommit RAM admission, bit adders, exhaustive small truth tables, K-map placement and ideal SR/JK state transitions. No actual pipeline, parallel execution, VM/hypervisor, electrical timing or performance measurement is implemented. K-map code places cells; students group/simplify/draw manually. Active-high SR 11 is rejected rather than resolved. JK models a chosen edge; the reading and block diagram explain opposite-phase master–slave storage. Tests check selected contracts and finite cases, not every input or written answer. RISC/CISC and interrupt differences are qualified by implementation; neither guarantees a speed/latency ranking.
 
 All13 artefacts matched authored committed source; the refined deck was read back after the keyboard improvement. All questions/explanations/guidance are original; official material is linked, not mirrored. Topics1–14 retained unchanged. Next: Topic16, recheck official scope before authoring. Earlier next-topic statements are historical checkpoints.
+
+## Current checkpoint — Topic 16, 21 December 2026
+
+Topics 1–16 are complete; Topics 17–20 remain skeleton-only. Topic 16 covers 16.1 Purposes of an Operating System then 16.2 Translation Software, checked against official version 3 printed p.35 before authoring. Its 13 artefacts include 36 offline interactive slides, substantial reading, six timed lessons/pedagogy/misconceptions/component map, pre/post tasks, five Python labs/challenges, starter/reference code, 28 test methods, 20 formative checks and an original 40-mark assessment/separate guidance.
+
+The unchanged read-only validation workflow passed the complete candidate in [run 286](https://github.com/mravariya/CS9618/actions/runs/50772973848), [commit](https://github.com/mravariya/CS9618/commit/62c13e067ceb66cc67e4e0d9a2b60e4781ee28bf), before completion-gate upgrade. Its raw job log showed all 28 Topic 16 SoftwareTests methods passing, Ran 28 tests / OK, and the repository-wide PASS for gates, local links, offline assets and reference tests. The workflow and validator were read again and matched the original unchanged files.
+
+Commit-pinned private previews loaded the public committed source at 390px and 1280px. All 36 positions were checked with notes/reveals hidden and shown: no horizontal overflow. Previous/Next, selector, Home/End, arrows, Show all/return, notes and feedback controls were exercised. The phone paging diagram and desktop syntax-route diagram were visually inspected. No preview was published. Actual local ZIP extraction, video playback and caption accuracy were not tested.
+
+All 13 artefacts matched authored committed source after trimming only editor-added trailing whitespace. Models cover deterministic one-burst schedulers, paging/segment arithmetic, FIFO/LRU traces, a toy lexer/name grammar and safe numeric RPN. They do not implement real processes, disk/RAM activity, a general parser/compiler, or arbitrary source execution. Test coverage is bounded, not a proof of every workload or written answer. All new questions/explanations/guidance are original; official material is linked, not mirrored. Topics 1–15 retained unchanged. Next: Topic 17, section 17.1, after rechecking official scope. Earlier next-topic statements are historical checkpoints.
