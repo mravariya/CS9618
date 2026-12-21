@@ -24,7 +24,7 @@ for folder in TOPICS:
 for md in ROOT.rglob("*.md"):
     if ".git" in md.parts:
         continue
-    for href in re.findall(r"[[^]]*](([^)]+))", md.read_text(encoding="utf-8")):
+    for href in re.findall(r"\[[^\]]*\]\(([^)]+)\)", md.read_text(encoding="utf-8")):
         href = href.split("#")[0]
         if not href or "://" in href or href.startswith("mailto:"):
             continue
