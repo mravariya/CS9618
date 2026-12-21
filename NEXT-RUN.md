@@ -25,3 +25,5 @@ All new explanations/questions/rubrics are original; no Cambridge prose, papers 
 ## GitHub operational notes
 
 The existing authenticated owner session worked for this Topic 5 run. Browser UI commits landed with no observed rate limit. Another task may share a browser/profile for python-study-notes: do not access or modify it. On CS9618 HTTP 429 or “File could not be edited”, pause writes ten minutes, resume, and verify each intended file before retrying an uncertain action.
+
+Completion-record verification: run 83 succeeded after all completion records were in their intended paths, at commit 884ca79d2ef29d21dd2bc42ee14df4e4286319a8. A temporary nested-path editing mistake was repaired; the final tree has no duplicate nested curriculum/topic folders. Recheck the newest run after this note. Resume at Topic 6; Topics 1–5 are complete.
