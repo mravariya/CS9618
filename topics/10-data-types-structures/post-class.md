@@ -23,4 +23,3 @@ Using only a temporary directory, implement a private test of file-copy preservi
 5. Final data [S,T,R], front2, rear2, count3; removal order R,S,T. Equal pointers can mean full or empty, so inspect count. Dequeues returned P thenQ.
 6. Start2→0→3→-1; Free1→-1. Insert1:X, Next[1]=2, Head1, Free=-1. Edit logical3 means slot0 becomesY, links unchanged. Delete logical2 (slot2) by Next[1]=0; returned node2 becomes free with Next[2]=-1, Free2. Active1:X→0:Y→3:C→-1. Do not change Head when deleting that middle node. Contrast deleting head, which must advance Head.
 7. Credit a specific counterexample and a correction that predicts a new case. “Careless” is not a diagnosis. Require a fresh explanation after revealing feedback, not just a copied answer.
-8. 
